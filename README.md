@@ -65,7 +65,7 @@
 
 ### 실습 1 · 이미지 처리
 - 기능: 이미지를 서버로 전송해 흑백·흐림·윤곽선 처리를 수행하는 Flask 앱
-- 휴대폰 확인 화면: ![속도](webpro.first-ksj/images/week6(1)) ![흑백](webpro.first-ksj/images/week6(2))
+- 휴대폰 확인 화면: ![속도](week6/image/week6(1).jpg) ![흑백](week6/image/week6(2).jpg)
 - 브라우저가 보내는 값 / 서버가 돌려주는 값: 브라우저가 이미지와 처리 옵션을 `FormData`로 보내면, Flask 서버가 처리한 PNG 이미지를 돌려준다.
 - 로컬 확인: 세 가지 이미지 처리 옵션이 동작하는 것을 확인함.
 - 배포 URL: https://webpro-first-ksj.onrender.com
