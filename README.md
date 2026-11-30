@@ -89,7 +89,7 @@
 - 관리자 기능: 연습 계정·글 생성, 검색·신고 확인, 차단·해제, 연습 데이터 정리를 확인함.
 - 실행 화면: ![게시판 첫 화면] (week7/screenshots/site1.png)
 ! [운동 추천 글 목록] (week7/screenshots/site2.png)
-- 소스 주소: https://webpro-first-ksj-1.onrender.com/admin
+- 소스 주소: https://webpro-first-ksj-1.onrender.com/
 
 ### 모바일 스타일
 - 적용한 `@media` 조건: `@media (max-width: 600px)`
